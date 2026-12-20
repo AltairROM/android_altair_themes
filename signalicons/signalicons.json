@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "signalicons": [
+    {
+      "id": "classic_signal",
+      "name": "Classic Signal",
+      "package": "com.android.theme.signal_icon.classic",
+      "versionCode": 1
+    },
+    {
+      "id": "holo_signal",
+      "name": "Holo Signal",
+      "package": "com.android.theme.signal_icon.holo",
+      "versionCode": 1
+    },
+    {
+      "id": "materialfilled_signal",
+      "name": "Material Filled Signal",
+      "package": "com.android.theme.signal_icon.materialfilled",
+      "versionCode": 1
+    }
+  ]
+}

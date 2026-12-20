@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "batterystyles": [
+    {
+      "id": "twotoneportrait_battery",
+      "name": "Two Tone Portrait",
+      "package": "com.android.theme.battery.twotoneportrait",
+      "versionCode": 1
+    }
+  ]
+}
