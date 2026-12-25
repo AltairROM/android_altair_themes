@@ -1,23 +1,5 @@
 {
   "version": 1,
   "wifiicons": [
-    {
-      "id": "classic_wifi",
-      "name": "Classic Wi-Fi",
-      "package": "com.android.theme.wifi_icon.classic",
-      "versionCode": 1
-    },
-    {
-      "id": "holo_wifi",
-      "name": "Holo Wi-Fi",
-      "package": "com.android.theme.wifi_icon.holo",
-      "versionCode": 1
-    },
-    {
-      "id": "materialfilled_wifi",
-      "name": "Material Filled Wi-Fi",
-      "package": "com.android.theme.wifi_icon.materialfilled",
-      "versionCode": 1
-    }
   ]
 }
